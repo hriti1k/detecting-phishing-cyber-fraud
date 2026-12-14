@@ -1,0 +1,21 @@
+text,label
+"Your account will be blocked immediately, share OTP at http://secure-bank-login.example.test",phishing
+"Congratulations you won a prize claim reward now",phishing
+"IT support asks you to install remote access and share password",phishing
+"Urgent KYC update verify account at http://bank-login.example.test",phishing
+"Please send your CVV and PIN to confirm refund",phishing
+"Your parcel is delayed track through the official courier app",legitimate
+"Team meeting moved to 3 PM, please check calendar",legitimate
+"Thanks for the report, we will review it tomorrow",legitimate
+"Your library book is due next Monday",legitimate
+"Here are the notes from today's lecture",legitimate
+"Your bank account will be blocked, click http://sbi-secure-login.example.test",phishing
+"You have won free gift, pay processing fee now",phishing
+"Call police support team immediately and provide password",phishing
+"Confirm your account by entering OTP at http://example.test/verify",phishing
+"Your invoice is attached for the purchase you requested",legitimate
+"Please review the meeting agenda before tomorrow",legitimate
+"The project code is ready for your review",legitimate
+"Your appointment is confirmed for Friday at 10 AM",legitimate
+"Refund pending, share bank details now",phishing
+"Install this app and enable screen sharing to receive prize",phishing
